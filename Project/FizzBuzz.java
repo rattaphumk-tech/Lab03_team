@@ -1,0 +1,24 @@
+import java.util.ArrayList;
+import java.util.List;
+
+public class FizzBuzz {
+
+    public String convert(int number) {
+        return String.valueOf(number);
+    }
+
+    public List<String> generate(int start, int end) {
+        List<String> result = new ArrayList<>();
+        for (int i = start; i <= end; i++) {
+            result.add(convert(i));
+        }
+        return result;
+    }
+
+    public static void main(String[] args) {
+        FizzBuzz fizzBuzz = new FizzBuzz();
+        for (String item : fizzBuzz.generate(1, 100)) {
+            System.out.println(item);
+        }
+    }
+}
