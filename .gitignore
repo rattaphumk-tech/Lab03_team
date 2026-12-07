@@ -1,0 +1,14 @@
+# Java build output
+*.class
+out/
+
+# JUnit standalone jar (download locally, do not commit)
+*.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
