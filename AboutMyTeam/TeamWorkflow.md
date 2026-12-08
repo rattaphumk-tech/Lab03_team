@@ -5,8 +5,8 @@
 | ลำดับ | ชื่อ | Branch | หน้าที่ |
 |---|---|---|---|
 | 1 | Rattaphum Kerdprajeen | `Rattaphum_0057` | หัวหน้าทีม / ดูแล Repository, โครงสร้างคลาส `FizzBuzz`, กฎตัวเลขปกติ, ทดสอบผลลัพธ์ 1–100 และ Refactor รอบสุดท้าย |
-| 2 | Thanakit | `Thanakit_2690` | กฎ **Fizz** – ผลคูณของ 3 แสดง `Fizz` |
-| 3 | (สมาชิกคนที่ 3) | `Member3_XXXX` | กฎ **Buzz** – ผลคูณของ 5 แสดง `Buzz` |
+| 2 | Thanakit Lakonpol | `Thanakit_2690` | กฎ **Fizz** – ผลคูณของ 3 แสดง `Fizz` |
+| 3 | Noppavit | `Noppavit_2666` | กฎ **Buzz** – ผลคูณของ 5 แสดง `Buzz` |
 | 4 | (สมาชิกคนที่ 4) | `Member4_XXXX` | กฎ **FizzBuzz** – ผลคูณของทั้ง 3 และ 5 แสดง `FizzBuzz` |
 
 ## การแบ่งงาน
@@ -17,8 +17,8 @@
 | ลำดับ | ผู้รับผิดชอบ | Test (Red) | Code (Green) | สถานะ |
 |---|---|---|---|---|
 | 1 | Rattaphum_0057 | `NumberRuleTest` – 1, 2, 4 แสดงเป็นตัวเลข | สร้างคลาส `FizzBuzz` เมธอด `convert()` และ `generate()` | ✅ เสร็จแล้ว |
-| 2 | Thanakit_2690 | `FizzRuleTest` – 3, 6, 9 แสดง `Fizz` | เพิ่มเงื่อนไข `number % 3 == 0` | 🔄 กำลังทำ |
-| 3 | Member3_XXXX | `BuzzRuleTest` – 5, 10, 20 แสดง `Buzz` | เพิ่มเงื่อนไข `number % 5 == 0` | ⏳ รอ |
+| 2 | Thanakit_2690 | `FizzRuleTest` – 3, 6, 9 แสดง `Fizz` | เพิ่มเงื่อนไข `number % 3 == 0` | ✅ เสร็จแล้ว |
+| 3 | Noppavit_2666 | `BuzzRuleTest` – 5, 10, 20 แสดง `Buzz` | เพิ่มเงื่อนไข `number % 5 == 0` | 🔄 กำลังทำ |
 | 4 | Member4_XXXX | `FizzBuzzRuleTest` – 15, 30, 45 แสดง `FizzBuzz` | เพิ่มเงื่อนไข `number % 15 == 0` (ต้องอยู่ก่อน Fizz/Buzz) | ⏳ รอ |
 | 5 | Rattaphum_0057 | `GenerateTest` – ผลลัพธ์ 1–100 ครบ 100 ตัวและถูกต้อง | Refactor + ตรวจสอบงานรวม | ⏳ รอ |
 
