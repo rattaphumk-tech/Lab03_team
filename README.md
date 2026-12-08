@@ -24,7 +24,7 @@ Lab#3 – Configuration Management using Git (กิจกรรมที่ 3.3
 | 1 | `Rattaphum_0057` | โครงสร้าง `FizzBuzz` + กฎตัวเลขปกติ, ทดสอบผลลัพธ์ 1–100, ดูแล Repository | `FizzBuzz.java`, `NumberRuleTest.java`, `GenerateTest.java` |
 | 2 | `Thanakit_2690` | กฎ **Fizz** (ผลคูณของ 3) | `FizzRuleTest.java` |
 | 3 | `Noppavit_2666` | กฎ **Buzz** (ผลคูณของ 5) | `BuzzRuleTest.java` |
-| 4 | `Member4_XXXX` | กฎ **FizzBuzz** (ผลคูณของ 3 และ 5) | `FizzBuzzRuleTest.java` |
+| 4 | `Kongpob_0305` | กฎ **FizzBuzz** (ผลคูณของ 3 และ 5) | `FizzBuzzRuleTest.java` |
 
 รายละเอียดขั้นตอนการทำงานร่วมกันอยู่ที่ [AboutMyTeam/TeamWorkflow.md](AboutMyTeam/TeamWorkflow.md)
 
