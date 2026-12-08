@@ -12,3 +12,9 @@ I am responsible for: FizzBuzz 1-100 & JUnit tests
 Author: Thanakit Lakonpol
 My personal quote: Eyes on the sky, feet on the ground.
 I am responsible for: implementing the Fizz rule and writing unit tests.
+
+## Noppavit_2666
+
+Author: Noppavit Wongprasert
+My personal quote: Stay cool, stay legendary.
+I am responsible for: add Buzz rule test for multiples of 5
